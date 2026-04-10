@@ -10,14 +10,14 @@
 
 ---
 
-## 🔬 Current Research: PM Monitoring & Aerosol Dynamics
+## 🔬 Current Research: PM2.5 Oxidative Potential & Source Apportionment
 
-My ongoing research focuses on the precision monitoring of Particulate Matter (PM) and its interaction with the atmospheric boundary layer:
+My research in **Suzhou**—a major industrial and high-density urban hub—shifts the focus from simple $PM_{2.5}$ mass concentration to **Oxidative Potential (OP)**, a more precise metric for assessing aerosol-induced oxidative stress and health risks.
 
-* **Sensor Calibration & Deployment**: Evaluating the performance of low-cost laser scattering sensors (e.g., Plantower series) against reference-grade instruments; implementing error correction algorithms based on $RH$ (Relative Humidity) and temperature.
-* **Vertical Distribution Profiles**: Utilizing LiDAR or UAV-based platforms to investigate the vertical flux of $PM_{2.5}/PM_{10}$, correlating particle concentration with boundary layer stability.
-* **Aerosol Optics**: Bridging atmospheric physics with optoelectronics by studying the light-scattering properties of carbonaceous aerosols and their impact on solar irradiance.
-* **Data Assimilation**: Applying mathematical physics methods to model the spatio-temporal diffusion of pollutants in urban micro-environments.
+* **Targeted Micro-environment Sampling**: Systematic collection of offline $PM_{2.5}$ samples from representative high-intensity emission zones, including **Industrial Parks** and **Urban Tunnels**.
+* **Advanced Chemical Fingerprinting**: Utilizing **Offline Aerosol Mass Spectrometry (AMS)** and trace metal analysis to resolve the composition of organic aerosols and metallic fractions.
+* **Toxicological Quantification**: Applying the **Dithiothreitol (DTT) assay** to measure $OP^{DTT}$, quantifying the capacity of particles to induce biological oxidative stress.
+* **Source Attribution Modeling**: Integrating **Positive Matrix Factorization (PMF)** for source identification and **Multiple Linear Regression (MLR)** to attribute toxicity to specific chemical drivers and emission sources.
 
 ---
 
